@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Screenshot Maker</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Particles -->
+  <canvas id="particles"></canvas>
+
+  <div class="main-container">
+    <!-- Banner -->
+    <div class="banner">
+      <img src="https://i.ibb.co/CKryP6Vn/images-modified.png" alt="Logo" class="banner-logo" />
+      <div class="banner-title">Bkash Fake Payment screenshot maker</div>
+      <i class="fas fa-crown banner-icon"></i>
+    </div>
+
+    <!-- Form Card -->
+    <div class="form-card">
+      <div class="form-body">
+        <form id="paymentForm">
+          <div class="input-group">
+            <div class="input-wrapper">
+              <i class="fas fa-user"></i>
+              <input type="text" id="name" required />
+              <label for="name">রিসিভারের নাম</label>
+            </div>
+          </div>
+
+          <div class="input-group">
+            <div class="input-wrapper">
+              <i class="fas fa-phone"></i>
+              <input type="text" id="number" maxlength="11" required />
+              <label for="number">মোবাইল নাম্বার</label>
+            </div>
+          </div>
+
+          <div class="input-group">
+            <div class="input-wrapper">
+              <i class="fas fa-coins"></i>
+              <input type="text" id="amount" required />
+              <label for="amount">টাকার পরিমাণ</label>
+            </div>
+          </div>
+
+          <div class="input-group">
+            <div class="input-wrapper">
+              <i class="fas fa-comment-dots"></i>
+              <input type="text" id="reference" />
+              <label for="reference">রেফারেন্স (অপশনাল)</label>
+            </div>
+          </div>
+
+          <div class="input-group">
+            <div class="input-wrapper">
+              <i class="fas fa-barcode"></i>
+              <input type="text" id="txnId" />
+              <label for="txnId">ট্রানজেকশন আইডি (অপশনাল)</label>
+            </div>
+          </div>
+
+          <div class="input-group">
+            <div class="input-wrapper">
+              <i class="fas fa-clock"></i>
+              <input type="datetime-local" id="dateTime" required />
+              <label for="dateTime">তারিখ ও সময়</label>
+            </div>
+          </div>
+
+          <button type="submit" class="submit-btn">
+            <i class="fas fa-camera"></i>
+            Get Screenshot
+          </button>
+        </form>
+      </div>
+    </div>
+
+    <!-- About Box -->
+    <div class="about-box">
+      <h3>My self</h3>
+      <div class="dev-card">
+        <img src="https://i.ibb.co/8DVhrvxm/IMG-20251024-002328.jpg" alt="Developer" class="dev-logo" />
+        <div class="dev-name">Developer by - Shahi Vai</div>
+      </div>
+
+      <div class="contact-title">Contact us:</div>
+      <div class="social-links">
+        <a href="https://t.me/your_telegram_id" target="_blank">
+          <i class="fab fa-telegram"></i> Telegram
+        </a>
+        <a href="https://facebook.com/your_facebook_id" target="_blank">
+          <i class="fab fa-facebook"></i> Facebook
+        </a>
+      </div>
+
+      <div class="about-text">
+        <strong>About:</strong><br>
+        এই সাইটটি কারো ক্ষতি করার উদ্দেশ্যে নয়। এটি শুধুমাত্র শিক্ষামূলক এবং ডেভেলপমেন্টের জন্য তৈরি। কোনো প্রতারণামূলক কাজে ব্যবহার করবেন না। আমরা কোনো আর্থিক লেনদেনের দায়িত্ব নিই না।
+      </div>
+
+      <div class="thank-you">
+        Thank you for visiting.
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
